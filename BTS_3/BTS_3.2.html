@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>BTS 3.2 - Immagini, Jumbotron, Alert</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <style>
+        .float-start-img {
+            float: left;
+            margin-right: 15px;
+            margin-bottom: 10px;
+        }
+        .float-end-img {
+            float: right;
+            margin-left: 15px;
+            margin-bottom: 10px;
+        }
+        img {
+            transition: transform 0.3s ease-in-out;
+        }
+        img:hover {
+            transform: scale(1.05);
+        }
+    </style>
+</head>
+<body>
+    <div class="container-fluid bg-dark text-white py-4 mb-4">
+        <div class="container">
+            <h1 class="text-center">Esercizio BTS_3.2</h1>
+            <h2 class="text-center">Immagini, Jumbotron, Alert e Bottoni</h2>
+        </div>
+    </div>
+
+    <div class="container">
+        <!-- Jumbotron -->
+        <div class="container-fluid bg-info text-white p-5 mb-5 rounded">
+            <h1 class="display-4">🖼️ Galleria di Immagini</h1>
+            <p class="lead">Scopri le nostre tre immagini bellissime presentate con stili diversi di Bootstrap.</p>
+            <hr class="my-4">
+            <p>Ogni immagine viene mostrata con una presentazione unica: una è un cerchio fluttuante a destra, una è una thumbnail centrata, e l'ultima è un'immagine con bordi arrotondati fluttuante a sinistra.</p>
+        </div>
+
+        <!-- Sezione Immagini -->
+        <div class="row mb-5">
+            <div class="col-12">
+                <h3 class="text-primary mb-4">Domanda 1 - Tre Immagini con Stili Diversi</h3>
+
+                <!-- Immagine 1: Fluttuante a destra in un cerchio -->
+                <div class="mb-5">
+                    <h5 class="text-success">Immagine 1: Fluttuante a Destra in Cerchio</h5>
+                    <img src="https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=200&h=200&fit=crop" 
+                         alt="Montagna" class="rounded-circle float-end-img" width="200" height="200">
+                    <p>Questa è un'immagine della natura in stile cerchio. Bootstrap applica la classe <code>.rounded-circle</code> per creare questa forma circolare elegante. L'immagine è fluttuante a destra grazie alla classe <code>.float-end</code>. Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>
+                    <p>L'uso di immagini circolari è perfetto per profili, avatar o contenuti tematici dove si vuole dare un aspetto più morbido e professionale. L'effetto fluttuante a destra permette al testo di fluire attorno all'immagine in modo naturale.</p>
+                </div>
+
+                <!-- Immagine 2: Centrata in un thumbnail -->
+                <div class="mb-5">
+                    <h5 class="text-warning">Immagine 2: Centrata in Thumbnail</h5>
+                    <div class="text-center">
+                        <img src="https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=250&h=250&fit=crop" 
+                             alt="Paesaggio" class="img-thumbnail" width="250" height="250">
+                    </div>
+                    <p class="text-center mt-3"><em>Un'immagine con bordo thumbnail centrata</em></p>
+                    <p>La classe <code>.img-thumbnail</code> aggiunge un bordo grigiastro attorno all'immagine, creando l'effetto di una foto in cornice. Centrata usando <code>.text-center</code>, questa immagine attira l'attenzione al centro della pagina. La thumbnail è ideale per gallerie, portfolio o evidenziare immagini importanti nel contenuto.</p>
+                </div>
+
+                <!-- Immagine 3: Fluttuante a sinistra con bordi arrotondati -->
+                <div class="mb-5">
+                    <h5 class="text-danger">Immagine 3: Fluttuante a Sinistra con Bordi Arrotondati</h5>
+                    <img src="https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=200&h=200&fit=crop" 
+                         alt="Lago" class="rounded float-start-img" width="200" height="200">
+                    <p>Questa immagine è fluttuante a sinistra con bordi leggermente arrotondati. La classe <code>.rounded</code> di Bootstrap aggiunge angoli arrotondati morbidi, mentre <code>.float-start</code> la posiziona a sinistra. Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris.</p>
+                    <p>L'effetto dei bordi arrotondati rende l'immagine più sofisticata e moderna rispetto a angoli vivi. Questo stile è perfetto per contenuti editoriali, articoli di blog o presentazioni di progetti dove si vuole mantenere un'atmosfera professionale ma accogliente.</p>
+                </div>
+            </div>
+        </div>
+
+        <hr class="my-5">
+
+        <!-- Alert Dismissible -->
+        <div class="row mb-5">
+            <div class="col-12">
+                <h3 class="text-info mb-4">Domanda 3 - Alert Dismissible con Link Bookmark</h3>
+                <div class="alert alert-success alert-dismissible fade show" role="alert">
+                    <strong>✅ Successo!</strong> Hai visto tutte le immagini della galleria. 
+                    <a href="#top-of-page" class="alert-link fw-bold">Torna all'inizio della pagina</a> per iniziare di nuovo.
+                    <button type="button" class="btn-close" data-bs-dismiss="alert" aria-label="Close"></button>
+                </div>
+                <p class="text-muted small">💡 Suggerimento: Clicca la X in alto a destra per chiudere questo alert con effetto fade.</p>
+            </div>
+        </div>
+
+        <hr class="my-5">
+
+        <!-- Bottoni -->
+        <div class="row mb-5">
+            <div class="col-12">
+                <h3 class="text-warning mb-4">Domanda 4 - Button Outline e Block Level Button</h3>
+
+                <div class="mb-4">
+                    <h5 class="text-secondary">Button Outline (Stile Contorno)</h5>
+                    <p class="mb-3">I pulsanti outline hanno solo il bordo colorato, senza sfondo:</p>
+                    <div class="d-flex gap-2 flex-wrap mb-4">
+                        <button type="button" class="btn btn-outline-primary">Outline Primary</button>
+                        <button type="button" class="btn btn-outline-success">Outline Success</button>
+                        <button type="button" class="btn btn-outline-danger">Outline Danger</button>
+                        <button type="button" class="btn btn-outline-warning">Outline Warning</button>
+                        <button type="button" class="btn btn-outline-info">Outline Info</button>
+                    </div>
+                </div>
+
+                <div class="mb-4">
+                    <h5 class="text-secondary">Block Level Buttons (A Tutta Larghezza)</h5>
+                    <p class="mb-3">I pulsanti block level occupano tutta la larghezza del contenitore usando .d-grid:</p>
+                    <div class="d-grid gap-2 mb-3">
+                        <button type="button" class="btn btn-primary btn-lg">Block Button Primary</button>
+                        <button type="button" class="btn btn-success btn-lg">Block Button Success</button>
+                        <button type="button" class="btn btn-danger btn-lg">Block Button Danger</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <hr class="my-5">
+
+        <!-- Dropdown in Button Group -->
+        <div class="row mb-5">
+            <div class="col-12">
+                <h3 class="text-danger mb-4">Domanda 5 - DropDownMenu in Gruppo di Bottoni</h3>
+
+                <p class="mb-4">Un dropdown menu innestato in un gruppo di bottoni consente scelte multiple:</p>
+
+                <div class="btn-group" role="group" aria-label="Button group with dropdown">
+                    <button type="button" class="btn btn-primary">Pulsante 1</button>
+                    <button type="button" class="btn btn-primary">Pulsante 2</button>
+
+                    <div class="btn-group" role="group">
+                        <button id="btnGroupDrop1" type="button" class="btn btn-primary dropdown-toggle" 
+                                data-bs-toggle="dropdown" aria-expanded="false">
+                            📋 Menu
+                        </button>
+                        <ul class="dropdown-menu" aria-labelledby="btnGroupDrop1">
+                            <li><a class="dropdown-item" href="#">🏠 Home</a></li>
+                            <li><a class="dropdown-item" href="#">📋 Profilo</a></li>
+                            <li><a class="dropdown-item" href="#">⚙️ Impostazioni</a></li>
+                            <li><hr class="dropdown-divider"></li>
+                            <li><a class="dropdown-item text-danger" href="#">🚪 Logout</a></li>
+                        </ul>
+                    </div>
+                </div>
+
+                <p class="mt-4 text-muted"><em>Clicca sul pulsante "Menu" per aprire il dropdown menu.</em></p>
+            </div>
+        </div>
+
+        <!-- Bookmark invisibile per il link nel alert -->
+        <a id="top-of-page"></a>
+
+    </div>
+
+    <footer class="container-fluid bg-dark text-white text-center py-4 mt-5">
+        <p class="mb-0">🎓 Esercizio completato - BTS_3.2 | Bootstrap 5 Immagini, Jumbotron, Alert e Bottoni</p>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

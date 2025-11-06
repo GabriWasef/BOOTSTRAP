@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>BTS 3.1 - Tabelle Bootstrap</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+<style>
+    .table-striped tbody tr:nth-of-type(odd) {
+        background-color: #343a40; /* nero/grigio scuro */
+        color: white;
+    }
+    .table-striped tbody tr:nth-of-type(even) {
+        background-color: #6c757d; /* grigio medio */
+        color: white;
+    }
+</style>
+
+<body>
+    <div class="container-fluid bg-dark text-white py-4 mb-4">
+        <div class="container">
+            <h1 class="text-center">Esercizio BTS_3.1</h1>
+            <h2 class="text-center">Tabelle Bootstrap 5</h2>
+        </div>
+    </div>
+
+    <div class="container">
+        <!-- Domanda 1: Tabella 4x4 con intestazione rossa e strisce -->
+        <div class="row mb-5">
+            <div class="col-12">
+                <h3 class="text-primary mb-4">Domanda 1 - Tabella 4x4 + Intestazione (Rossa, A Strisce)</h3>
+                <p class="mb-3"><strong>Caratteristiche:</strong></p>
+                <ul>
+                    <li>Intestazione rossa (Danger - .bg-danger)</li>
+                    <li>Strisce nere e grige (.table-striped)</li>
+                    <li>Layout: 3x3 (intestazione + 3 righe, 3 colonne)</li>
+                </ul>
+
+                <div class="table-responsive mb-4">
+                    <table class="table table-striped">
+                        <thead class="table-danger">
+                            <tr>
+                                <th scope="col">Colonna 1</th>
+                                <th scope="col">Colonna 2</th>
+                                <th scope="col">Colonna 3</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>Dato 1.1</td>
+                                <td>Dato 1.2</td>
+                                <td>Dato 1.3</td>
+                            </tr>
+                            <tr>
+                                <td>Dato 2.1</td>
+                                <td>Dato 2.2</td>
+                                <td>Dato 2.3</td>
+                            </tr>
+                            <tr>
+                                <td>Dato 3.1</td>
+                                <td>Dato 3.2</td>
+                                <td>Dato 3.3</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </div>
+
+        <!-- Domanda 2: Tabella Responsive -->
+        <div class="row">
+            <div class="col-12">
+                <h3 class="text-success mb-4">Domanda 2 - Tabella Responsive (Stessa Struttura)</h3>
+                <p class="mb-3"><strong>Come è responsive:</strong></p>
+                <ul>
+                    <li>Avvolta in .table-responsive per scrollare orizzontalmente su schermi piccoli</li>
+                    <li>Stesse caratteristiche della tabella precedente (intestazione rossa, strisce)</li>
+                    <li>Riduci la larghezza della finestra per vedere l'effetto responsive</li>
+                </ul>
+
+                <div class="table-responsive">
+                    <table class="table table-striped table-hover">
+                        <thead class="table-danger">
+                            <tr>
+                                <th scope="col">Colonna 1</th>
+                                <th scope="col">Colonna 2</th>
+                                <th scope="col">Colonna 3</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>Dato Responsive 1.1</td>
+                                <td>Dato Responsive 1.2</td>
+                                <td>Dato Responsive 1.3</td>
+                            </tr>
+                            <tr>
+                                <td>Dato Responsive 2.1</td>
+                                <td>Dato Responsive 2.2</td>
+                                <td>Dato Responsive 2.3</td>
+                            </tr>
+                            <tr>
+                                <td>Dato Responsive 3.1</td>
+                                <td>Dato Responsive 3.2</td>
+                                <td>Dato Responsive 3.3</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <div class="alert alert-info mt-4">
+                    <h5 class="alert-heading">📱 Come Testare la Responsività</h5>
+                    <p class="mb-0">Apri gli strumenti di sviluppo del browser (F12) e attiva la modalità responsive. Riduci la larghezza della finestra per vedere come la tabella scorre orizzontalmente.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <footer class="container-fluid bg-dark text-white text-center py-4 mt-5">
+        <p class="mb-0">🎓 Esercizio completato - BTS_3.1 | Bootstrap 5 Tabelle</p>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
