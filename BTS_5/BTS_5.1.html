@@ -1,0 +1,432 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Phoenix E-Sports - Gaming Team</title>
+    
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    
+    <!-- Custom CSS con paletta colori personalizzata -->
+    <style>
+        /* ==================== PALETTA COLORI PERSONALIZZATA ==================== */
+        :root {
+            --bs-primary: #0066FF;
+            --bs-primary-rgb: 0, 102, 255;
+            --bs-secondary: #2C3E50;
+            --bs-secondary-rgb: 44, 62, 80;
+            --bs-success: #00FF88;
+            --bs-success-rgb: 0, 255, 136;
+            --bs-info: #00D4FF;
+            --bs-info-rgb: 0, 212, 255;
+            --bs-warning: #FFB800;
+            --bs-warning-rgb: 255, 184, 0;
+            --bs-danger: #FF0055;
+            --bs-danger-rgb: 255, 0, 85;
+            --bs-light: #F8F9FA;
+            --bs-light-rgb: 248, 249, 250;
+            --bs-dark: #0A0E27;
+            --bs-dark-rgb: 10, 14, 39;
+        }
+
+        /* Applicazione colori personalizzati */
+        .btn-primary {
+            background-color: var(--bs-primary);
+            border-color: var(--bs-primary);
+        }
+        .btn-primary:hover {
+            background-color: #0052CC;
+            border-color: #0052CC;
+        }
+        
+        .bg-primary {
+            background-color: var(--bs-primary) !important;
+        }
+        .text-primary {
+            color: var(--bs-primary) !important;
+        }
+        .bg-secondary {
+            background-color: var(--bs-secondary) !important;
+        }
+        .bg-success {
+            background-color: var(--bs-success) !important;
+        }
+        .text-success {
+            color: var(--bs-success) !important;
+        }
+        .bg-info {
+            background-color: var(--bs-info) !important;
+        }
+        .text-info {
+            color: var(--bs-info) !important;
+        }
+        .bg-warning {
+            background-color: var(--bs-warning) !important;
+        }
+        .text-warning {
+            color: var(--bs-warning) !important;
+        }
+        .bg-danger {
+            background-color: var(--bs-danger) !important;
+        }
+        .text-danger {
+            color: var(--bs-danger) !important;
+        }
+        .bg-dark {
+            background-color: var(--bs-dark) !important;
+        }
+        
+        /* Alert personalizzati */
+        .alert-primary {
+            background-color: rgba(0, 102, 255, 0.1);
+            border-color: var(--bs-primary);
+            color: #004099;
+        }
+        .alert-success {
+            background-color: rgba(0, 255, 136, 0.1);
+            border-color: var(--bs-success);
+            color: #00994d;
+        }
+        .alert-info {
+            background-color: rgba(0, 212, 255, 0.1);
+            border-color: var(--bs-info);
+            color: #007d99;
+        }
+        .alert-warning {
+            background-color: rgba(255, 184, 0, 0.1);
+            border-color: var(--bs-warning);
+            color: #996f00;
+        }
+        .alert-danger {
+            background-color: rgba(255, 0, 85, 0.1);
+            border-color: var(--bs-danger);
+            color: #990033;
+        }
+
+        /* ==================== STILI GENERALI ==================== */
+        body {
+            background-color: #FFFFFF;
+            color: #212529;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        /* Hero Section */
+        .hero-section {
+            background: linear-gradient(135deg, var(--bs-dark) 0%, var(--bs-secondary) 100%);
+            color: white;
+            padding: 80px 0;
+            text-align: center;
+        }
+
+        .hero-section h1 {
+            font-size: 2.5rem;
+            font-weight: bold;
+            margin-bottom: 20px;
+        }
+
+        /* Cards personalizzate */
+        .custom-card {
+            border: none;
+            border-radius: 15px;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+            transition: transform 0.3s ease;
+        }
+
+        .custom-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 15px rgba(0, 0, 0, 0.2);
+        }
+
+        /* Footer */
+        footer {
+            background-color: var(--bs-dark);
+            color: white;
+            padding: 30px 0;
+            margin-top: 50px;
+        }
+
+        /* Navbar personalizzata */
+        .navbar-dark .navbar-nav .nav-link {
+            color: white;
+            transition: color 0.3s ease;
+        }
+
+        .navbar-dark .navbar-nav .nav-link:hover {
+            color: var(--bs-info);
+        }
+
+        /* Badge personalizzati */
+        .badge-custom {
+            font-size: 0.9rem;
+            padding: 8px 15px;
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            .hero-section h1 {
+                font-size: 2rem;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- ==================== NAVBAR CON DROPDOWN ==================== -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="#">
+                <span class="text-primary">Phoenix</span> E-Sports
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" 
+                    aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link active" aria-current="page" href="#home">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#about">Chi Siamo</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#team">Team</a>
+                    </li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" id="navbarDropdown" role="button" 
+                           data-bs-toggle="dropdown" aria-expanded="false">
+                            Tornei
+                        </a>
+                        <ul class="dropdown-menu" aria-labelledby="navbarDropdown">
+                            <li><a class="dropdown-item" href="#">Tornei Attivi</a></li>
+                            <li><a class="dropdown-item" href="#">Risultati</a></li>
+                            <li><hr class="dropdown-divider"></li>
+                            <li><a class="dropdown-item" href="#">Calendario</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#contact">Contatti</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- ==================== HERO SECTION ==================== -->
+    <section class="hero-section" id="home">
+        <div class="container">
+            <h1>Benvenuti in <span class="text-primary">Phoenix E-Sports</span></h1>
+            <p class="lead">Il team gaming italiano di livello professionale</p>
+            <div class="mt-4">
+                <button class="btn btn-primary btn-lg me-2">Unisciti a Noi</button>
+                <button class="btn btn-outline-light btn-lg">Scopri di Più</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== ALERT INFORMATIVO ==================== -->
+    <div class="container mt-4">
+        <div class="alert alert-info alert-dismissible fade show" role="alert">
+            <strong>Novità!</strong> Abbiamo vinto il torneo regionale 2025! 
+            <a href="#" class="alert-link">Leggi i dettagli</a>
+            <button type="button" class="btn-close" data-bs-dismiss="alert" aria-label="Close"></button>
+        </div>
+    </div>
+
+    <!-- ==================== CHI SIAMO ==================== -->
+    <section class="py-5" id="about">
+        <div class="container">
+            <h2 class="text-center mb-5">Chi Siamo</h2>
+            <div class="row g-4">
+                <div class="col-md-6 col-lg-4">
+                    <div class="card custom-card h-100">
+                        <div class="card-body text-center">
+                            <div class="display-4 text-primary mb-3">🎮</div>
+                            <h5 class="card-title">Gaming Professionale</h5>
+                            <p class="card-text">Team competitivo con giocatori esperti in vari titoli esports come League of Legends, Valorant e CS2.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-4">
+                    <div class="card custom-card h-100">
+                        <div class="card-body text-center">
+                            <div class="display-4 text-success mb-3">🏆</div>
+                            <h5 class="card-title">Vittorie e Successi</h5>
+                            <p class="card-text">Abbiamo vinto oltre 15 tornei regionali e nazionali negli ultimi 2 anni.</p>
+                            <span class="badge bg-success badge-custom">15+ Tornei</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-4">
+                    <div class="card custom-card h-100">
+                        <div class="card-body text-center">
+                            <div class="display-4 text-info mb-3">👥</div>
+                            <h5 class="card-title">Community Attiva</h5>
+                            <p class="card-text">Più di 5000 membri nella nostra community Discord che condividono la passione per il gaming.</p>
+                            <span class="badge bg-info badge-custom">5000+ Membri</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== TEAM ==================== -->
+    <section class="py-5 bg-light" id="team">
+        <div class="container">
+            <h2 class="text-center mb-5">Il Nostro Team</h2>
+            <div class="row g-4">
+                <div class="col-sm-6 col-md-4 col-lg-3">
+                    <div class="card custom-card text-center">
+                        <div class="card-body">
+                            <div class="display-1 mb-3">👨‍💻</div>
+                            <h5 class="card-title">PhoenixAce</h5>
+                            <p class="card-text text-muted">Team Captain</p>
+                            <span class="badge bg-primary">Valorant</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-sm-6 col-md-4 col-lg-3">
+                    <div class="card custom-card text-center">
+                        <div class="card-body">
+                            <div class="display-1 mb-3">🎯</div>
+                            <h5 class="card-title">ShadowStrike</h5>
+                            <p class="card-text text-muted">Entry Fragger</p>
+                            <span class="badge bg-danger">CS2</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-sm-6 col-md-4 col-lg-3">
+                    <div class="card custom-card text-center">
+                        <div class="card-body">
+                            <div class="display-1 mb-3">⚡</div>
+                            <h5 class="card-title">LightningFast</h5>
+                            <p class="card-text text-muted">Support</p>
+                            <span class="badge bg-success">LoL</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-sm-6 col-md-4 col-lg-3">
+                    <div class="card custom-card text-center">
+                        <div class="card-body">
+                            <div class="display-1 mb-3">🔥</div>
+                            <h5 class="card-title">BlazeMaster</h5>
+                            <p class="card-text text-muted">Strategist</p>
+                            <span class="badge bg-warning text-dark">Valorant</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== STATISTICHE CON ALERT ==================== -->
+    <section class="py-5">
+        <div class="container">
+            <h2 class="text-center mb-4">Statistiche del Team</h2>
+            <div class="row g-3">
+                <div class="col-md-6">
+                    <div class="alert alert-success" role="alert">
+                        <h5 class="alert-heading">✅ Tasso di Vittoria</h5>
+                        <p class="mb-0">Il nostro team mantiene un impressionante <strong>78% di vittorie</strong> nei tornei ufficiali.</p>
+                    </div>
+                </div>
+                <div class="col-md-6">
+                    <div class="alert alert-warning" role="alert">
+                        <h5 class="alert-heading">⚠️ Prossimo Torneo</h5>
+                        <p class="mb-0">Registrazioni aperte per il campionato nazionale. <strong>Scadenza: 30 Dicembre</strong></p>
+                    </div>
+                </div>
+                <div class="col-md-6">
+                    <div class="alert alert-primary" role="alert">
+                        <h5 class="alert-heading">📢 Streaming Live</h5>
+                        <p class="mb-0">Seguici su Twitch ogni mercoledì alle 21:00 per vedere i nostri allenamenti!</p>
+                    </div>
+                </div>
+                <div class="col-md-6">
+                    <div class="alert alert-danger" role="alert">
+                        <h5 class="alert-heading">🎯 Obiettivo 2025</h5>
+                        <p class="mb-0">Qualificazione ai campionati europei entro giugno 2025!</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== FORM CONTATTI ==================== -->
+    <section class="py-5 bg-light" id="contact">
+        <div class="container">
+            <div class="row justify-content-center">
+                <div class="col-lg-8">
+                    <h2 class="text-center mb-4">Contattaci</h2>
+                    <div class="card custom-card">
+                        <div class="card-body p-4">
+                            <form>
+                                <div class="mb-3">
+                                    <label for="nome" class="form-label">Nome Completo</label>
+                                    <input type="text" class="form-control" id="nome" placeholder="Il tuo nome">
+                                </div>
+                                <div class="mb-3">
+                                    <label for="email" class="form-label">Email</label>
+                                    <input type="email" class="form-control" id="email" placeholder="nome@esempio.com">
+                                </div>
+                                <div class="mb-3">
+                                    <label for="motivo" class="form-label">Motivo del contatto</label>
+                                    <select class="form-select" id="motivo">
+                                        <option selected>Scegli...</option>
+                                        <option value="1">Unirsi al team</option>
+                                        <option value="2">Sponsorizzazione</option>
+                                        <option value="3">Partnership</option>
+                                        <option value="4">Informazioni generali</option>
+                                    </select>
+                                </div>
+                                <div class="mb-3">
+                                    <label for="messaggio" class="form-label">Messaggio</label>
+                                    <textarea class="form-control" id="messaggio" rows="4" placeholder="Scrivi qui il tuo messaggio..."></textarea>
+                                </div>
+                                <div class="d-grid">
+                                    <button type="submit" class="btn btn-primary btn-lg">Invia Messaggio</button>
+                                </div>
+                            </form>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== FOOTER ==================== -->
+    <footer class="text-center">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-4 mb-3">
+                    <h5 class="text-primary">Phoenix E-Sports</h5>
+                    <p class="text-light">Il tuo team gaming di riferimento</p>
+                </div>
+                <div class="col-md-4 mb-3">
+                    <h5>Link Utili</h5>
+                    <ul class="list-unstyled">
+                        <li><a href="#" class="text-light text-decoration-none">Privacy Policy</a></li>
+                        <li><a href="#" class="text-light text-decoration-none">Termini di Servizio</a></li>
+                        <li><a href="#" class="text-light text-decoration-none">FAQ</a></li>
+                    </ul>
+                </div>
+                <div class="col-md-4 mb-3">
+                    <h5>Social Media</h5>
+                    <div>
+                        <a href="#" class="text-light me-3">📱 Instagram</a>
+                        <a href="#" class="text-light me-3">🐦 Twitter</a>
+                        <a href="#" class="text-light">💬 Discord</a>
+                    </div>
+                </div>
+            </div>
+            <hr class="bg-light">
+            <p class="text-light mb-0">&copy; 2025 Phoenix E-Sports. Tutti i diritti riservati.</p>
+        </div>
+    </footer>
+
+    <!-- Bootstrap 5 JS Bundle -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
