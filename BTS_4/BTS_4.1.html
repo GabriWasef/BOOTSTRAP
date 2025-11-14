@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>BTS 4.1 - Componenti Bootstrap Avanzati</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+<body>
+    <!-- NAVBAR -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-primary">
+        <div class="container-fluid">
+            <a class="navbar-brand" href="#"><strong>🎓 Esercizio BTS_4.1</strong></a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" 
+                    aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="#badges">Badges</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#pagination">Pagination</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#listgroup">List Group</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#cards">Cards</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#collapse">Collapse</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <div class="container my-5">
+        <!-- BADGES -->
+        <section id="badges" class="mb-5">
+            <h2 class="text-primary mb-4">📍 Badges - Etichette e Indicatori</h2>
+            <div class="row">
+                <div class="col-lg-6 mb-4">
+                    <h5>Badge Rettangolari</h5>
+                    <p>
+                        Notifiche <span class="badge bg-primary">12</span>
+                        Messaggi <span class="badge bg-success">5</span>
+                        Avvertimenti <span class="badge bg-warning text-dark">3</span>
+                        Errori <span class="badge bg-danger">2</span>
+                    </p>
+                </div>
+                <div class="col-lg-6 mb-4">
+                    <h5>Badge Pillola (Arrotondati)</h5>
+                    <p>
+                        <span class="badge rounded-pill bg-primary">Primary</span>
+                        <span class="badge rounded-pill bg-success">Success</span>
+                        <span class="badge rounded-pill bg-info">Info</span>
+                        <span class="badge rounded-pill bg-danger">Danger</span>
+                    </p>
+                </div>
+            </div>
+            <h5 class="mt-4">Badge negli Heading</h5>
+            <h1>Titolo Principale <span class="badge bg-secondary">Nuovo</span></h1>
+            <h3>Sottotitolo <span class="badge bg-info">In sviluppo</span></h3>
+        </section>
+
+        <hr class="my-5">
+
+        <!-- PAGINATION -->
+        <section id="pagination" class="mb-5">
+            <h2 class="text-success mb-4">📄 Pagination - Navigazione tra Pagine</h2>
+
+            <h5>Pagination Standard</h5>
+            <nav aria-label="Page navigation">
+                <ul class="pagination">
+                    <li class="page-item disabled"><a class="page-link" href="#">Precedente</a></li>
+                    <li class="page-item"><a class="page-link" href="#">1</a></li>
+                    <li class="page-item active" aria-current="page">
+                        <span class="page-link">2</span>
+                    </li>
+                    <li class="page-item"><a class="page-link" href="#">3</a></li>
+                    <li class="page-item"><a class="page-link" href="#">4</a></li>
+                    <li class="page-item"><a class="page-link" href="#">5</a></li>
+                    <li class="page-item"><a class="page-link" href="#">Successivo</a></li>
+                </ul>
+            </nav>
+
+            <h5 class="mt-4">Pagination Centrata</h5>
+            <nav aria-label="Page navigation">
+                <ul class="pagination justify-content-center">
+                    <li class="page-item"><a class="page-link" href="#">«</a></li>
+                    <li class="page-item"><a class="page-link" href="#">1</a></li>
+                    <li class="page-item active"><span class="page-link">2</span></li>
+                    <li class="page-item"><a class="page-link" href="#">3</a></li>
+                    <li class="page-item"><a class="page-link" href="#">»</a></li>
+                </ul>
+            </nav>
+
+            <h5 class="mt-4">Pagination a Destra</h5>
+            <nav aria-label="Page navigation">
+                <ul class="pagination justify-content-end">
+                    <li class="page-item disabled"><a class="page-link" href="#">Precedente</a></li>
+                    <li class="page-item"><a class="page-link" href="#">1</a></li>
+                    <li class="page-item active"><span class="page-link">2</span></li>
+                    <li class="page-item"><a class="page-link" href="#">3</a></li>
+                    <li class="page-item"><a class="page-link" href="#">Successivo</a></li>
+                </ul>
+            </nav>
+        </section>
+
+        <hr class="my-5">
+
+        <!-- LIST GROUP -->
+        <section id="listgroup" class="mb-5">
+            <h2 class="text-info mb-4">📋 List Group - Elenchi Strutturati</h2>
+
+            <div class="row">
+                <div class="col-lg-6 mb-4">
+                    <h5>List Group Base</h5>
+                    <ul class="list-group">
+                        <li class="list-group-item active" aria-current="true">Home</li>
+                        <li class="list-group-item">Profilo</li>
+                        <li class="list-group-item">Impostazioni</li>
+                        <li class="list-group-item">Privacy</li>
+                        <li class="list-group-item">Account</li>
+                    </ul>
+                </div>
+
+                <div class="col-lg-6 mb-4">
+                    <h5>List Group con Colori</h5>
+                    <ul class="list-group">
+                        <li class="list-group-item">Item Standard</li>
+                        <li class="list-group-item list-group-item-primary">Item Primary</li>
+                        <li class="list-group-item list-group-item-success">Item Success</li>
+                        <li class="list-group-item list-group-item-warning">Item Warning</li>
+                        <li class="list-group-item list-group-item-danger">Item Danger</li>
+                    </ul>
+                </div>
+            </div>
+
+            <h5 class="mt-4">List Group Flush (Senza Bordi)</h5>
+            <ul class="list-group list-group-flush">
+                <li class="list-group-item">Item 1</li>
+                <li class="list-group-item">Item 2</li>
+                <li class="list-group-item">Item 3</li>
+                <li class="list-group-item">Item 4</li>
+            </ul>
+        </section>
+
+        <hr class="my-5">
+
+        <!-- CARDS -->
+        <section id="cards" class="mb-5">
+            <h2 class="text-warning mb-4">🎨 Cards - Contenitori Versatili</h2>
+
+            <div class="row">
+                <div class="col-lg-4 mb-4">
+                    <div class="card h-100">
+                        <div class="card-header bg-primary text-white">
+                            <h5 class="card-title mb-0">Card 1</h5>
+                        </div>
+                        <div class="card-body">
+                            <p class="card-text">Questa è una card con header, body e footer. Perfetta per organizzare il contenuto.</p>
+                        </div>
+                        <div class="card-footer">
+                            <small class="text-muted">Ultimo aggiornamento: oggi</small>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-4 mb-4">
+                    <div class="card h-100">
+                        <img src="https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=400&h=200&fit=crop" 
+                             class="card-img-top" alt="Immagine card">
+                        <div class="card-body">
+                            <h5 class="card-title">Card con Immagine</h5>
+                            <p class="card-text">Una card con immagine in cima e contenuto sotto.</p>
+                            <a href="#" class="btn btn-primary btn-sm">Scopri di più</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-4 mb-4">
+                    <div class="card h-100 bg-light">
+                        <div class="card-body">
+                            <h5 class="card-title">Card Lista</h5>
+                            <ul class="list-group list-group-flush">
+                                <li class="list-group-item bg-light">Elemento 1</li>
+                                <li class="list-group-item bg-light">Elemento 2</li>
+                                <li class="list-group-item bg-light">Elemento 3</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <hr class="my-5">
+
+        <!-- COLLAPSE / ACCORDION -->
+        <section id="collapse" class="mb-5">
+            <h2 class="text-danger mb-4">🔽 Collapse & Accordion - Contenuto Collassabile</h2>
+
+            <div class="accordion" id="accordionExample">
+                <div class="accordion-item">
+                    <h2 class="accordion-header" id="headingOne">
+                        <button class="accordion-button" type="button" data-bs-toggle="collapse" 
+                                data-bs-target="#collapseOne" aria-expanded="true" aria-controls="collapseOne">
+                            📚 Sezione 1: Introduzione
+                        </button>
+                    </h2>
+                    <div id="collapseOne" class="accordion-collapse collapse show" 
+                         aria-labelledby="headingOne" data-bs-parent="#accordionExample">
+                        <div class="accordion-body">
+                            <p>Benvenuto alla sezione di introduzione di Bootstrap 5. Qui troverai tutte le informazioni necessarie per iniziare a utilizzare il framework.</p>
+                            <ul>
+                                <li>Installazione di Bootstrap</li>
+                                <li>Configurazione iniziale</li>
+                                <li>Primi componenti</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="accordion-item">
+                    <h2 class="accordion-header" id="headingTwo">
+                        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" 
+                                data-bs-target="#collapseTwo" aria-expanded="false" aria-controls="collapseTwo">
+                            🎯 Sezione 2: Componentistica Avanzata
+                        </button>
+                    </h2>
+                    <div id="collapseTwo" class="accordion-collapse collapse" 
+                         aria-labelledby="headingTwo" data-bs-parent="#accordionExample">
+                        <div class="accordion-body">
+                            <p>Scopri i componenti più avanzati di Bootstrap 5 come le card, i modali, i tooltip e molto altro.</p>
+                            <p>Questi componenti ti permetteranno di creare interfacce più complesse e professionali.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="accordion-item">
+                    <h2 class="accordion-header" id="headingThree">
+                        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" 
+                                data-bs-target="#collapseThree" aria-expanded="false" aria-controls="collapseThree">
+                            💡 Sezione 3: Best Practices e Tips
+                        </button>
+                    </h2>
+                    <div id="collapseThree" class="accordion-collapse collapse" 
+                         aria-labelledby="headingThree" data-bs-parent="#accordionExample">
+                        <div class="accordion-body">
+                            <p><strong>Best practices con Bootstrap 5:</strong></p>
+                            <ol>
+                                <li>Utilizza il grid system responsivo</li>
+                                <li>Personalizza le variabili Sass</li>
+                                <li>Evita classi inline, preferisci le utility di Bootstrap</li>
+                                <li>Testa sempre su dispositivi mobili</li>
+                                <li>Leggi la documentazione ufficiale</li>
+                            </ol>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <hr class="my-5">
+
+        <!-- RIEPILOGO -->
+        <section class="alert alert-light border">
+            <h3 class="text-center text-primary mb-4">✅ Componenti Utilizzati in BTS_4.1</h3>
+            <div class="row text-center">
+                <div class="col-md-2">
+                    <div class="badge bg-primary p-3">Badges</div>
+                </div>
+                <div class="col-md-2">
+                    <div class="badge bg-success p-3">Pagination</div>
+                </div>
+                <div class="col-md-2">
+                    <div class="badge bg-info p-3">List Group</div>
+                </div>
+                <div class="col-md-2">
+                    <div class="badge bg-warning text-dark p-3">Cards</div>
+                </div>
+                <div class="col-md-2">
+                    <div class="badge bg-danger p-3">Collapse</div>
+                </div>
+                <div class="col-md-2">
+                    <div class="badge bg-secondary p-3">Navbar</div>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <footer class="container-fluid bg-dark text-white text-center py-4 mt-5">
+        <p class="mb-0">🎓 Esercizio completato - BTS_4.1 | Bootstrap 5 Componenti Avanzati</p>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
